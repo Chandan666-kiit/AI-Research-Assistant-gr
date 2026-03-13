@@ -1,0 +1,5 @@
+Notebooks/
+.env
+venv/
+__pycache__/
+*.pdf
